@@ -6,7 +6,7 @@
 
 [Roadmap](../roadmap.md) · [Acceptance checks](delivery.md) · [Review workflow](verification.md)
 
-Use this queue to pick a change. Use the matching D number in the delivery plan to determine when it is done. GitHub assigns PR numbers independently. [#25](https://github.com/Khubaib7-del/Prime-Agent-Desktop/pull/25) is the baseline feature merge, [#26](https://github.com/Khubaib7-del/Prime-Agent-Desktop/pull/26) covers the plan and [#27](https://github.com/Khubaib7-del/Prime-Agent-Desktop/pull/27) covers D01. PRs #26 and #27 merged. [#28](https://github.com/Khubaib7-del/Prime-Agent-Desktop/pull/28) delivered D02. D03a (#29) and D03b (#30) merged. Next is D04a (#31).
+Use this queue to pick a change. Use the matching D number in the delivery plan to determine when it is done. GitHub assigns PR numbers independently. [#25](https://github.com/Khubaib7-del/Kree/pull/25) is the baseline feature merge, [#26](https://github.com/Khubaib7-del/Kree/pull/26) covers the plan and [#27](https://github.com/Khubaib7-del/Kree/pull/27) covers D01. PRs #26 and #27 merged. [#28](https://github.com/Khubaib7-del/Kree/pull/28) delivered D02. D03a (#29) and D03b (#30) merged. [D04a (#31)](https://github.com/Khubaib7-del/Kree/pull/31) merged. The public identity and branding transition to Kree (public README/identity, visible desktop branding, and installer continuity) is sequenced ahead of D04b while keeping the D04b engineering contract unchanged. Next engineering item is D04b (#32).
 
 ## Operating rules
 
@@ -18,9 +18,11 @@ Use this queue to pick a change. Use the matching D number in the delivery plan 
 
 ## Next implementation contract
 
-D04a (#31) owns live event identity and measured timing. Bind workspace, local session, engine generation, remote session and attempt at the adapter boundary. Exercise stale tools, switching, stopped partials and late acknowledgments. Keep replay side effects disabled. Protect draft and viewport restoration. Cover stale pinned empty sessions, read-only misclassification and updater diagnostics in reversible fixes.
+D04b (#32) reconciles local history with engine replay. Preserve the event ownership and timing rules from D04a. Normalize live, replay and reconnect records before presentation. Use the same fixture for one load and two consecutive loads. Both must yield identical transcript steps, tool states, inspection metadata, compactions and usage. Preserve distinct messages that happen to have the same text.
 
-D04b (#32) owns idempotent history reconciliation. D05 (#33) owns control receipts. Use the [interaction reference matrix](affectui.md) for fixtures now and visual work at the assigned deliveries.
+Reject stale events across projects and connection generations. Test an interrupted load, a live event during replay and a newer draft. Replay must never repeat effects, duplicate status, expose opaque reasoning or discard the draft.
+
+D05 (#33) owns control receipts. Use the [interaction reference matrix](affectui.md) for fixtures now and visual work at the assigned deliveries.
 
 See [interaction acceptance](interaction.md#desktop-acceptance-by-proposed-pr) for the numbered split and later follow-ups.
 

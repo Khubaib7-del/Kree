@@ -1,6 +1,17 @@
-# Brand: the butterfly and how it moves
+# Brand: Kree identity and historical Prime Agent mark
 
-## Source
+## Kree public identity
+
+The repository's public identity uses the Kree mark and wordmark in `assets/brand/`:
+
+- `kree-lockup-black-transparent.svg` and `kree-lockup-white-transparent.svg`: horizontal lockups for light and dark backgrounds.
+- `kree-icon-black-transparent.svg` and `kree-icon-white-transparent.svg`: standalone icon marks for light and dark backgrounds.
+
+Keep the original optical spacing and do not reconstruct the wordmark with a system font. The current `v1.3.11` Windows application binary still displays the historical Prime Agent butterfly described below until the visible desktop branding pass updates the application chrome and executable icon.
+
+## Historical Prime Agent butterfly
+
+### Source
 
 The mark is Prime Agent's butterfly. `assets/brand/prime-butterfly.svg` (white) and
 `prime-butterfly-black.svg` are copied unchanged from

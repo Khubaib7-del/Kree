@@ -1,4 +1,6 @@
-# Prime Agent Desktop documentation
+# Kree documentation
+
+Formerly Prime Agent Desktop.
 
 [Installation and current features](../README.md) · [Roadmap](roadmap.md) · [Delivery sequence](plan/delivery.md)
 
